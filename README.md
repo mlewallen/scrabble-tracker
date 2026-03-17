@@ -1,16 +1,57 @@
-# React + Vite
+# Scrabble Tracker 🧩✍️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, mobile-friendly web application for tracking family Scrabble games. Built with React and Vite, featuring a sleek glassmorphic design with support for both Dark and Light modes.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Multi-Player Support**: Add 2+ players and track their scores round by round.
+- **Turn Tracking**: Always know whose turn it is with clear UI indicators.
+- **Historical Leaderboard**: Tracks game history and displays total wins over time.
+- **Dynamic Theming**: Toggle between Dark and Light modes. Preference is saved automatically!
+- **Data Persistence**: Uses `localStorage` to ensure your active game and history are never lost.
+- **Mobile-First Design**: Optimized for a smooth experience on any device.
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- [npm](https://www.npmjs.com/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/mlewallen/scrabble-tracker.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd scrabble-tracker
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## 🏗️ Technical Stack
+
+- **Framework**: React 18+
+- **Build Tool**: Vite
+- **Icons**: Lucide React
+- **Persistence**: Browser `localStorage`
+- **Styling**: Vanilla CSS with modern variable-based design systems
+
+## 🛠️ Architecture
+
+The project follows the **A.N.T.** 3-layer architecture:
+1. **Layer 1 (Architecture)**: Core logic SOPs and data schemas.
+2. **Layer 2 (Navigation)**: React component logic and view management.
+3. **Layer 3 (Tools/App)**: Client-side storage utilities and custom hooks (`useGame`).
+
+## 📜 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
